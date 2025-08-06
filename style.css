@@ -1,0 +1,17 @@
+ .destaques img{
+    width: 27%;
+      padding: 40px;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      border-radius: 15%;
+      transition: 0.1s all ease-in;
+ }
+.destaques img:hover{
+border-radius: 25%;
+width: 26%;
+}
+body{
+    margin: 0;
+    background-color: rgb(185, 0, 0);
+}
